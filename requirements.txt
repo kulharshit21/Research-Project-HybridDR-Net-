@@ -1,0 +1,17 @@
+torch
+torchvision
+timm
+transformers
+albumentations
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+pillow
+jupyter
+notebook
+pytorch-grad-cam
+segment-anything

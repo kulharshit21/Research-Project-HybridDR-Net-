@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the project report and repository."
+title: "HybridDR-Net: Bidirectional Cross-Attention Fusion of DINOv2 and ConvNeXt for Multi-Stage Diabetic Retinopathy Grading"
+authors:
+  - family-names: "Kulkarni"
+    given-names: "Harshit Ravindra"
+  - family-names: "Aman"
+    given-names: "Harshit"
+keywords:
+  - diabetic retinopathy
+  - medical imaging
+  - DINOv2
+  - ConvNeXt
+  - cross-attention
+  - domain adaptation
+  - uncertainty estimation
+  - knowledge distillation
+repository-code: "https://github.com/kulharshit21/Research-Project-HybridDR-Net-"
+date-released: "2026-04-29"
+version: "1.0.0"
+license: "MIT"

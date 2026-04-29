@@ -1,0 +1,106 @@
+{
+  "idrid_metrics": {
+    "qwk": 0.7805578952583857,
+    "f1_macro": 0.5683748151006495,
+    "f1_per_class": {
+      "No DR": 0.8450704225352113,
+      "Mild": 0.2,
+      "Moderate": 0.6301369863013698,
+      "Severe NPDR": 0.5,
+      "PDR": 0.6666666666666666
+    },
+    "mild_f1": 0.2,
+    "accuracy": 0.6699029126213593,
+    "ece": 0.25434829193411523,
+    "mean_uncertainty_per_grade": {
+      "No DR": 0.46617215433541465,
+      "Mild": 0.6031633198261261,
+      "Moderate": 0.4685843260958791,
+      "Severe NPDR": 0.45836749908171204,
+      "PDR": 0.4339921038884383
+    },
+    "high_uncertainty_percent": 100.0
+  },
+  "dr_master_metrics": {
+    "qwk": 0.937960553251776,
+    "f1_macro": 0.9235726728957289,
+    "num_eval_samples": 2000
+  },
+  "lesion_metrics": {
+    "MA": {
+      "raw_dice_mean": null,
+      "refined_dice_mean": null,
+      "dice_delta": null,
+      "raw_iou_mean": null,
+      "refined_iou_mean": null,
+      "iou_delta": null
+    },
+    "HE": {
+      "raw_dice_mean": null,
+      "refined_dice_mean": null,
+      "dice_delta": null,
+      "raw_iou_mean": null,
+      "refined_iou_mean": null,
+      "iou_delta": null
+    },
+    "EX": {
+      "raw_dice_mean": null,
+      "refined_dice_mean": null,
+      "dice_delta": null,
+      "raw_iou_mean": null,
+      "refined_iou_mean": null,
+      "iou_delta": null
+    },
+    "SE": {
+      "raw_dice_mean": null,
+      "refined_dice_mean": null,
+      "dice_delta": null,
+      "raw_iou_mean": null,
+      "refined_iou_mean": null,
+      "iou_delta": null
+    }
+  },
+  "targets": {
+    "ece_lt_0p10": false,
+    "high_unc_pct_lt_15": false,
+    "medsam_dice_delta_gt_0p05": {
+      "MA": false,
+      "HE": false,
+      "EX": false,
+      "SE": false
+    },
+    "medsam_iou_target_0p85": {
+      "MA": false,
+      "HE": false,
+      "EX": false,
+      "SE": false
+    }
+  },
+  "num_reports": 103,
+  "num_per_image_reports": 103,
+  "per_image_report_archive": "../phase4_reports.zip",
+  "prediction_distribution": {
+    "PDR": 11,
+    "Moderate": 41,
+    "Severe NPDR": 9,
+    "No DR": 37,
+    "Mild": 5
+  },
+  "true_distribution": {
+    "PDR": 13,
+    "Severe NPDR": 19,
+    "Moderate": 32,
+    "No DR": 34,
+    "Mild": 5
+  },
+  "confidence_summary": {
+    "mean": 0.9010810603215856,
+    "min": 0.5007117986679077,
+    "max": 0.9880820512771606
+  },
+  "uncertainty_summary": {
+    "mean": 0.4680703700456804,
+    "min": 0.24101229012012482,
+    "max": 0.948712170124054
+  }
+}

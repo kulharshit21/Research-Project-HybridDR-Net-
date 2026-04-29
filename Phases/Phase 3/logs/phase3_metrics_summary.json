@@ -1,0 +1,48 @@
+{
+  "phase": 3,
+  "epochs_ran": 18,
+  "best_idrid_qwk": 0.8173111032280951,
+  "best_mean_dice": 0.11782410477813157,
+  "best_mild_f1": 0.0,
+  "idrid_final": {
+    "qwk": 0.8173111032280951,
+    "accuracy": 71.84466019417476,
+    "f1_macro": 0.5723752220109676,
+    "mild_f1": 0.0,
+    "f1_per_class": {
+      "No DR": 0.8648648648648649,
+      "Mild": 0.0,
+      "Moderate": 0.676056338028169,
+      "Severe NPDR": 0.5517241379310345,
+      "PDR": 0.7692307692307693
+    }
+  },
+  "dr_master_final": {
+    "qwk": 0.9460605144041526,
+    "accuracy": 92.52109348633142,
+    "f1_macro": 0.9291064114291426,
+    "f1_per_class": {
+      "No DR": 0.8433569631831694,
+      "Mild": 0.9253517767708085,
+      "Moderate": 0.9156380930811913,
+      "Severe NPDR": 0.984016274338855,
+      "PDR": 0.9771689497716894
+    }
+  },
+  "segmentation_final": {
+    "mean_dice": 0.006172524790124482,
+    "lesion_dice": {
+      "MA": 0.0007375300112586973,
+      "HE": 0.009082628308202733,
+      "EX": 0.012942125597460703,
+      "SE": 0.0019278152435757928
+    }
+  },
+  "targets": {
+    "idrid_qwk_gt_0_87": false,
+    "idrid_mild_f1_gt_0_40": false,
+    "idrid_f1_macro_gt_0_72": false,
+    "mean_lesion_dice_gt_0_45": false,
+    "dr_qwk_gte_0_945": true
+  }
+}
