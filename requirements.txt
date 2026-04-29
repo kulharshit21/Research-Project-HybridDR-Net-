@@ -13,5 +13,6 @@ tqdm
 pillow
 jupyter
 notebook
-pytorch-grad-cam
+grad-cam
+requests
 segment-anything

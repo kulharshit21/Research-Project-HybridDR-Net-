@@ -59,7 +59,7 @@ Important: this is an academic research prototype, not a clinical diagnostic dev
 | Primary metric | Quadratic Weighted Kappa (QWK), supported by accuracy, macro F1, per-class F1, Dice/IoU, ECE, and latency |
 | Main datasets | DR_MASTER, EyePACS/Kaggle DR Detection, APTOS 2019, IDRiD |
 | Strongest source-domain result | DR_MASTER QWK 0.9475, accuracy 92.86%, macro F1 0.9324 |
-| Strongest target-domain result | IDRiD QWK 0.8173 without target-grade fine-tuning |
+| Strongest target-domain result | IDRiD QWK 0.8173 without target-label fine-tuning |
 | Publication note | Accepted for presentation at HCSET 2026, Paper ID: 2026HCSET4115, according to Appendix B of the report |
 
 ## Abstract
@@ -97,7 +97,7 @@ The project therefore does not treat DR grading as a simple image classification
 | Path | Contents |
 | --- | --- |
 | [`FINAL DOC REPORT.pdf`](FINAL%20DOC%20REPORT.pdf) | Complete 69-page project report with abstract, literature survey, sprint methodology, results, conclusion, appendices, and references. |
-| [`Probelms and Solutions.docx`](Probelms%20and%20Solutions.docx) | Challenge-resolution document covering dataset issues, architecture design, phase failures, paper corrections, and lessons learned. |
+| [`Problems and Solutions.docx`](Problems%20and%20Solutions.docx) | Challenge-resolution document covering dataset issues, architecture design, phase failures, paper corrections, and lessons learned. |
 | [`Architecture.png`](Architecture.png) | Main architecture diagram. |
 | [`Phases/Phase 1`](Phases/Phase%201) | Foundation training on DR_MASTER, notebook, logs, checkpoints, and visualizations. |
 | [`Phases/Phase 2`](Phases/Phase%202) | Cross-domain adaptation with Deep CORAL, logs, checkpoints, and visualizations. |
@@ -253,7 +253,7 @@ Interpretation: Phase 1 established the main source-domain baseline. The report 
 | Severe NPDR | 0.9814 | 0.5517 |
 | PDR | 0.9746 | 0.7692 |
 
-Interpretation: Phase 2 is the strongest research result. DR_MASTER QWK improved from 0.9417 to 0.9475, while IDRiD reached 0.8173 without target-grade fine-tuning. However, Mild NPDR collapsed on IDRiD, showing that domain alignment cannot replace missing class evidence.
+Interpretation: Phase 2 is the strongest research result. DR_MASTER QWK improved from 0.9417 to 0.9475, while IDRiD reached 0.8173 without target-label fine-tuning. However, Mild NPDR collapsed on IDRiD, showing that domain alignment cannot replace missing class evidence.
 
 ### Phase 3: Exploratory Lesion Supervision
 
