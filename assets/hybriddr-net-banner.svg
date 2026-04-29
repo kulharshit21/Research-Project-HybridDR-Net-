@@ -34,12 +34,12 @@
       .pulse2 { transform-origin: center; animation: pulse 3.4s ease-in-out infinite; }
       .float { animation: float 5.5s ease-in-out infinite; }
       .float2 { animation: float 6.5s ease-in-out infinite reverse; }
-      .label { font: 700 19px Verdana, sans-serif; letter-spacing: 1.5px; fill: #dff9f0; }
-      .small { font: 500 15px Verdana, sans-serif; fill: #b8d8d1; }
-      .title { font: 800 70px Georgia, serif; fill: #fff8e8; letter-spacing: -2px; }
-      .subtitle { font: 500 25px Verdana, sans-serif; fill: #dbf2eb; }
+      .label { font: 700 18px Verdana, sans-serif; letter-spacing: 1.4px; fill: #dff9f0; }
+      .small { font: 500 14px Verdana, sans-serif; fill: #b8d8d1; }
+      .title { font: 800 58px Georgia, serif; fill: #fff8e8; letter-spacing: -1.6px; }
+      .subtitle { font: 500 21px Verdana, sans-serif; fill: #dbf2eb; }
       .metric { font: 700 29px Verdana, sans-serif; fill: #ffe6a6; }
-      .metricSmall { font: 500 14px Verdana, sans-serif; fill: #d6e8e3; }
+      .metricSmall { font: 600 13px Verdana, sans-serif; fill: #d6e8e3; }
       @keyframes dash { to { stroke-dashoffset: -220; } }
       @keyframes pulse { 0%,100% { transform: scale(1); opacity: .82; } 50% { transform: scale(1.12); opacity: 1; } }
       @keyframes float { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-12px); } }
@@ -65,38 +65,39 @@
     <circle cx="198" cy="188" r="6" fill="#fff1a3" class="pulse" />
   </g>
 
-  <g transform="translate(370 86)">
+  <g transform="translate(350 76)">
     <text class="title" x="0" y="70">HybridDR-Net</text>
-    <text class="subtitle" x="4" y="112">DINOv2 + ConvNeXt + bidirectional cross-attention for DR grading</text>
-    <path class="flow" d="M2 150 C132 122 220 178 350 150 S592 128 725 154" stroke="#9be9d8" stroke-width="5" stroke-linecap="round" opacity="0.78" />
+    <text class="subtitle" x="4" y="110">DINOv2 + ConvNeXt + bidirectional cross-attention</text>
+    <text class="subtitle" x="4" y="140">for multi-stage diabetic retinopathy grading</text>
+    <path class="flow" d="M2 168 C122 140 216 190 334 166 S548 144 646 170" stroke="#9be9d8" stroke-width="5" stroke-linecap="round" opacity="0.78" />
     <g class="float">
-      <rect x="0" y="178" width="164" height="76" rx="18" fill="#0d2b38" stroke="#63d5c4" stroke-opacity="0.8" />
-      <text class="label" x="23" y="210">DINOv2</text>
-      <text class="small" x="23" y="235">global context</text>
+      <rect x="0" y="202" width="164" height="66" rx="18" fill="#0d2b38" stroke="#63d5c4" stroke-opacity="0.8" />
+      <text class="label" x="23" y="230">DINOv2</text>
+      <text class="small" x="23" y="253">global context</text>
     </g>
     <g class="float2">
-      <rect x="190" y="178" width="184" height="76" rx="18" fill="#1f3048" stroke="#f3c969" stroke-opacity="0.8" />
-      <text class="label" x="221" y="210">ConvNeXt</text>
-      <text class="small" x="221" y="235">lesion texture</text>
+      <rect x="190" y="202" width="184" height="66" rx="18" fill="#1f3048" stroke="#f3c969" stroke-opacity="0.8" />
+      <text class="label" x="221" y="230">ConvNeXt</text>
+      <text class="small" x="221" y="253">lesion texture</text>
     </g>
     <g class="float">
-      <rect x="400" y="178" width="178" height="76" rx="18" fill="#24373a" stroke="#f09068" stroke-opacity="0.85" />
-      <text class="label" x="436" y="210">BCAF</text>
-      <text class="small" x="424" y="235">cross-attend</text>
-    </g>
-    <g class="float2">
-      <rect x="604" y="178" width="184" height="76" rx="18" fill="#332e28" stroke="#ffe29a" stroke-opacity="0.8" />
-      <text class="label" x="633" y="210">QWK 0.9475</text>
-      <text class="small" x="635" y="235">best DR_MASTER</text>
+      <rect x="400" y="202" width="178" height="66" rx="18" fill="#24373a" stroke="#f09068" stroke-opacity="0.85" />
+      <text class="label" x="436" y="230">BCAF</text>
+      <text class="small" x="424" y="253">cross-attend</text>
     </g>
   </g>
 
-  <g transform="translate(1040 68)">
-    <circle cx="88" cy="88" r="66" fill="none" stroke="#ffe29a" stroke-width="5" stroke-opacity="0.78" class="orbit" />
-    <circle cx="88" cy="88" r="42" fill="#07131f" stroke="#a7f3d0" stroke-opacity="0.9" />
-    <text class="metric" x="26" y="82">0.8173</text>
-    <text class="metricSmall" x="31" y="108">IDRiD QWK</text>
-    <text class="metricSmall" x="21" y="188">103 explainability reports</text>
-    <text class="metricSmall" x="31" y="214">517M teacher params</text>
+  <g transform="translate(1010 56)">
+    <rect x="0" y="0" width="218" height="248" rx="28" fill="#07131f" fill-opacity="0.32" stroke="#ffe29a" stroke-opacity="0.18" />
+    <circle cx="109" cy="76" r="58" fill="none" stroke="#ffe29a" stroke-width="5" stroke-opacity="0.78" class="orbit" />
+    <circle cx="109" cy="76" r="40" fill="#07131f" stroke="#a7f3d0" stroke-opacity="0.9" />
+    <text class="metric" x="109" y="73" text-anchor="middle">0.8173</text>
+    <text class="metricSmall" x="109" y="100" text-anchor="middle">IDRiD QWK</text>
+    <rect x="24" y="150" width="170" height="40" rx="14" fill="#332e28" stroke="#ffe29a" stroke-opacity="0.72" />
+    <text class="metricSmall" x="109" y="171" text-anchor="middle">0.9475 DR_MASTER</text>
+    <text class="metricSmall" x="109" y="186" text-anchor="middle">best QWK</text>
+    <rect x="24" y="202" width="170" height="42" rx="14" fill="#0d2b38" stroke="#63d5c4" stroke-opacity="0.62" />
+    <text class="metricSmall" x="109" y="220" text-anchor="middle">103 reports</text>
+    <text class="metricSmall" x="109" y="236" text-anchor="middle">517M teacher params</text>
   </g>
 </svg>
