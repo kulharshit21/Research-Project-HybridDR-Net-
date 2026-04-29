@@ -5,6 +5,8 @@
 
   <p><strong>Bidirectional Cross-Attention Fusion of DINOv2 and ConvNeXt for Multi-Stage Diabetic Retinopathy Grading</strong></p>
 
+  <p><strong>Project Team:</strong> Harshit Ravindra Kulkarni and Harshit Aman</p>
+
   <p>
     <a href="FINAL%20DOC%20REPORT.pdf"><img alt="Report" src="https://img.shields.io/badge/report-PDF-cd5c5c?style=for-the-badge"></a>
     <a href="Architecture.png"><img alt="Architecture" src="https://img.shields.io/badge/architecture-available-2f7d6d?style=for-the-badge"></a>
