@@ -12,7 +12,6 @@
     <a href="Architecture.png"><img alt="Architecture" src="https://img.shields.io/badge/architecture-available-2f7d6d?style=for-the-badge"></a>
     <a href="requirements.txt"><img alt="Python" src="https://img.shields.io/badge/python-3.10-254d70?style=for-the-badge"></a>
     <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-research%20prototype-ee6c4d?style=for-the-badge">
-    <img alt="Git LFS" src="https://img.shields.io/badge/checkpoints-Git%20LFS-6a4c93?style=for-the-badge">
   </p>
 </div>
 
@@ -20,7 +19,7 @@
 
 HybridDR-Net is a multi-phase research project for five-class diabetic retinopathy (DR) grading from retinal fundus images. It combines a transformer branch, DINOv2-Large, with a convolutional branch, ConvNeXt-Large, and fuses both through Bidirectional Cross-Attention Fusion (BCAF). The project was designed around practical medical-AI issues: severe class imbalance, subtle neighbouring-grade boundaries, domain shift between datasets, uncertainty-aware interpretation, lesion-level grounding, and lightweight deployment attempts.
 
-This repository contains the full project artifacts available in this workspace: final report, notebooks, logs, metrics summaries, visualizations, model checkpoints, compressed clinical reports, challenge-resolution notes, citation metadata, and an expanded result summary.
+This repository contains the project documentation, notebooks, logs, metrics summaries, visualizations, compressed clinical reports, challenge-resolution notes, citation metadata, and an expanded result summary.
 
 Important: this is an academic research prototype, not a clinical diagnostic device. It should not be used for medical decision-making without independent clinical validation, calibration, regulatory review, and prospective testing.
 
@@ -99,17 +98,15 @@ The project therefore does not treat DR grading as a simple image classification
 | [`FINAL DOC REPORT.pdf`](FINAL%20DOC%20REPORT.pdf) | Complete 69-page project report with abstract, literature survey, sprint methodology, results, conclusion, appendices, and references. |
 | [`Problems and Solutions.docx`](Problems%20and%20Solutions.docx) | Challenge-resolution document covering dataset issues, architecture design, phase failures, paper corrections, and lessons learned. |
 | [`Architecture.png`](Architecture.png) | Main architecture diagram. |
-| [`Phases/Phase 1`](Phases/Phase%201) | Foundation training on DR_MASTER, notebook, logs, checkpoints, and visualizations. |
-| [`Phases/Phase 2`](Phases/Phase%202) | Cross-domain adaptation with Deep CORAL, logs, checkpoints, and visualizations. |
-| [`Phases/Phase 3`](Phases/Phase%203) | Exploratory lesion-supervision notebook, segmentation/grading logs, checkpoints, and visualizations. |
+| [`Phases/Phase 1`](Phases/Phase%201) | Foundation training on DR_MASTER, notebook, logs, and visualizations. |
+| [`Phases/Phase 2`](Phases/Phase%202) | Cross-domain adaptation with Deep CORAL, logs, and visualizations. |
+| [`Phases/Phase 3`](Phases/Phase%203) | Exploratory lesion-supervision notebook, segmentation/grading logs, and visualizations. |
 | [`Phases/Phase 4`](Phases/Phase%204) | Explainability and uncertainty analysis, Grad-CAM-style overlays, compact summary, full compressed reports. |
-| [`Phases/Phase 5`](Phases/Phase%205) | Knowledge-distillation experiment, student checkpoint, result JSON, and visualizations. |
+| [`Phases/Phase 5`](Phases/Phase%205) | Knowledge-distillation experiment, result JSON, and visualizations. |
 | [`docs/RESULTS_SUMMARY.md`](docs/RESULTS_SUMMARY.md) | Compact per-phase result sheet extracted from logs and reports. |
 | [`assets/hybriddr-net-banner.svg`](assets/hybriddr-net-banner.svg) | Animated README banner. |
 | [`CITATION.cff`](CITATION.cff) | Citation metadata for GitHub citation UI. |
 | [`requirements.txt`](requirements.txt) | Practical dependency list inferred from the notebooks. |
-
-Large `.pth` checkpoints and the large Phase 4 report archive are tracked with Git LFS. After cloning, run `git lfs pull` if checkpoint files appear as small pointer files.
 
 ## Model Architecture
 
@@ -387,7 +384,6 @@ The report's future enhancement roadmap is directly tied to observed limitations
 ```bash
 git clone https://github.com/kulharshit21/Research-Project-HybridDR-Net-.git
 cd Research-Project-HybridDR-Net-
-git lfs pull
 python -m venv .venv
 . .venv/Scripts/activate
 pip install -r requirements.txt
@@ -408,7 +404,6 @@ Before rerunning, update dataset paths, pretrained DINOv2 paths, ConvNeXt checkp
 
 | Artifact type | Notes |
 | --- | --- |
-| Checkpoints | Tracked through Git LFS because several `.pth` files are around 1.9 GB. |
 | Phase 4 reports | Full per-image report archive is compressed as `phase4_reports.zip`; compact metrics are in `phase4_summary.json`. |
 | Extracted logs | Small JSON/CSV summaries are extracted for easier inspection without opening ZIPs. |
 | Visualizations | Key plots are extracted so the README can render visual evidence directly. |
